@@ -109,7 +109,7 @@ networks:
 # ENVIRONMENT VARIABLES TO SET IN PORTAINER:
 #
 # Required:
-# MONGODB_URI=mongodb+srv://lahari:9R8En3qh7Csjd8Ve@travelconnect.jovulzu.mongodb.net/travelconnect?retryWrites=true&w=majority&appName=travelconnect
+# MONGODB_URI=mongodb+srv://username:password@databasename.jovulzu.mongodb.net/db_name?retryWrites=true&w=majority&appName=your_app_name
 # JWT_SECRET=travelconnect_super_secret_jwt_key_2024
 # JWT_REFRESH_SECRET=travelconnect_super_secret_refresh_key_2024
 # GOOGLE_MAPS_API_KEY=AIzaSyAR6BJ14sWn5T9nn8Hy0C9XyqLUR7vF06k
